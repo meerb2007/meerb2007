@@ -1,4 +1,24 @@
-## Hi there 👋
+# Hi, I'm Meerab Aamir 👋
+
+🛡️ Cyber Security Intern @CodeAlpha | 
+🐍 Python Developer | 
+📍 Lahore, Pakistan
+
+## 🔐 About Me
+I'm a Cyber Security student passionate about 
+network security, ethical hacking, and building 
+secure systems.
+
+## 🚀 Projects
+🌐 Network Sniffer — Captures live network packets using Python & Scapy
+🎣 Phishing Awareness — Security awareness training presentation
+🔍 Secure Code Review — Python application security audit
+
+## 🛠️ Skills
+Python · Network Security · Scapy · Cyber Security · Ethical Hacking
+
+## 📫 Let's Connect!
+Open to internships and collaborations!
 
 <!--
 **meerb2007/meerb2007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
